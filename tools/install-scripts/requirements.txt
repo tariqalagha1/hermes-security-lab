@@ -1,0 +1,5 @@
+# Hermes Security Lab — Python Dependencies
+dirsearch
+pysocks
+httpx
+pyyaml
